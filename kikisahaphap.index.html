@@ -1,0 +1,281 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rizki Nursandi Iskandar - Portofolio Profesional</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+darkMode: 'class',
+theme: {
+extend: {
+colors: {
+brand: {
+50: '#f0fdf4',
+100: '#dcfce7',
+500: '#10b981',
+600: '#059669',
+700: '#047857',
+900: '#064e3b',
+}
+},
+fontFamily: {
+sans: ['Inter', 'sans-serif'],
+}
+}
+}
+}
+</script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body {
+font-family: 'Inter', sans-serif;
+scroll-behavior: smooth;
+}
+</style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen selection:bg-brand-500 selection:text-slate-950">
+
+<!-- NAVIGATION BAR -->
+<nav class="sticky top-0 z-50 bg-slate-900/85 backdrop-blur-md border-b border-slate-800">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex-shrink-0">
+<span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-brand-500 to-emerald-400 bg-clip-text text-transparent">
+RIZKI N. I.
+</span>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex space-x-8">
+<a href="#tentang" class="text-slate-300 hover:text-brand-500 transition-colors font-medium text-sm">Tentang</a>
+<a href="#keahlian" class="text-slate-300 hover:text-brand-500 transition-colors font-medium text-sm">Keahlian</a>
+<a href="#pengalaman" class="text-slate-300 hover:text-brand-500 transition-colors font-medium text-sm">Pengalaman</a>
+<a href="#pencapaian" class="text-slate-300 hover:text-brand-500 transition-colors font-medium text-sm">Penghargaan</a>
+<a href="#kontak" class="text-slate-300 hover:text-brand-500 transition-colors font-medium text-sm">Kontak</a>
+</div>
+<!-- Call To Action -->
+<div class="hidden md:block">
+<a href="mailto:rizkinursandiiskandar@gmail.com" class="inline-flex items-center justify-center px-4 py-2 text-sm font-semibold rounded-lg bg-brand-600 text-white hover:bg-brand-500 transition duration-200 shadow-lg shadow-brand-600/20">
+Hubungi Saya
+</a>
+</div>
+<!-- Mobile menu button -->
+<div class="md:hidden flex items-center">
+<button id="mobile-menu-btn" class="text-slate-400 hover:text-slate-200 focus:outline-none">
+<svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+</svg>
+</button>
+</div>
+</div>
+</div>
+<!-- Mobile Menu, show/hide based on menu state. -->
+<div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-1">
+<a href="#tentang" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Tentang</a>
+<a href="#keahlian" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Keahlian</a>
+<a href="#pengalaman" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Pengalaman</a>
+<a href="#pencapaian" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Penghargaan</a>
+<a href="#kontak" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Kontak</a>
+<a href="mailto:rizkinursandiiskandar@gmail.com" class="block w-full text-center mt-4 px-4 py-2.5 rounded-md bg-brand-600 text-white font-semibold">Hubungi Saya</a>
+</div>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-32 bg-slate-950">
+<!-- Background light elements -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 opacity-10 blur-3xl pointer-events-none bg-gradient-to-r from-brand-500 to-indigo-500 rounded-full"></div>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+<!-- Hero Left / Bio Info -->
+<div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-400 border border-brand-500/20">
+<span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse mr-2"></span>
+Aktif Mencari Peluang Baru
+</span>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
+Rizki Nursandi <span class="bg-gradient-to-r from-brand-400 to-emerald-300 bg-clip-text text-transparent">Iskandar</span>
+</h1>
+<p class="text-xl sm:text-2xl font-semibold text-slate-300">
+Marketing Recruitment HR & Talent Acquisition Specialist
+</p>
+<p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+Profesional berpengalaman dalam bidang retail, pendidikan, dan rekrutmen pemasaran. Memiliki kemampuan komunikasi persuasif yang kuat, berorientasi pada pencapaian target, serta ahli dalam pengelolaan kandidat untuk mendukung pertumbuhan organisasi secara berkelanjutan.
+</p>
+
+<!-- Quick Contact Badges -->
+<div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+<div class="flex items-center space-x-2 text-xs bg-slate-900 border border-slate-800 px-3 py-2 rounded-lg">
+<svg class="w-4 h-4 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+</svg>
+<span class="text-slate-300 font-medium">Bogor, Indonesia</span>
+</div>
+<a href="mailto:rizkinursandiiskandar@gmail.com" class="flex items-center space-x-2 text-xs bg-slate-900 hover:bg-slate-800 border border-slate-800 px-3 py-2 rounded-lg transition">
+<svg class="w-4 h-4 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+</svg>
+<span class="text-slate-300 font-medium">rizkinursandiiskandar@gmail.com</span>
+</a>
+<a href="https://wa.me/6283117235011" target="_blank" class="flex items-center space-x-2 text-xs bg-slate-900 hover:bg-slate-800 border border-slate-800 px-3 py-2 rounded-lg transition">
+<svg class="w-4 h-4 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+</svg>
+<span class="text-slate-300 font-medium">+62 831-1723-5011</span>
+</a>
+</div>
+
+<!-- Call to Action Buttons -->
+<div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-4">
+<a href="#kontak" class="inline-flex items-center justify-center px-6 py-3 text-base font-semibold rounded-lg bg-brand-600 text-white hover:bg-brand-500 transition duration-200 shadow-lg shadow-brand-600/30">
+Hubungi Kolaborasi
+</a>
+<a href="#pengalaman" class="inline-flex items-center justify-center px-6 py-3 text-base font-semibold rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 transition duration-200 border border-slate-700">
+Lihat Pengalaman Kerja
+</a>
+</div>
+</div>
+
+<!-- Hero Right / Avatar & Stats Card -->
+<div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+<!-- Profile Frame with Glow -->
+<div class="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full p-1.5 bg-gradient-to-tr from-brand-500 to-indigo-500 shadow-2xl">
+<!-- Inside placeholder / Avatar Image -->
+<div class="w-full h-full rounded-full overflow-hidden bg-slate-800 flex items-center justify-center border-4 border-slate-900 relative group">
+<!-- Fallback premium graphic illustration if photo can't load -->
+<div class="absolute inset-0 bg-slate-800 flex flex-col items-center justify-center p-6 text-center">
+<span class="text-6xl font-bold text-brand-400">RNI</span>
+<span class="text-xs text-slate-400 mt-2 font-medium">Talent Acquisition Specialist</span>
+<span class="text-[10px] text-slate-500 max-w-[150px] mt-1">Universitas Ibn Khaldun Bogor</span>
+</div>
+</div>
+</div>
+
+<!-- Floating Badge: Experience -->
+<div class="absolute -bottom-4 right-1/2 translate-x-1/2 lg:translate-x-0 lg:right-6 bg-slate-900/90 border border-slate-800 p-4 rounded-xl shadow-xl backdrop-blur-sm max-w-[200px]">
+<div class="flex items-center space-x-3">
+<div class="p-2 bg-brand-500/10 rounded-lg text-brand-400">
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+</svg>
+</div>
+<div>
+<p class="text-2xl font-bold text-white">3.70</p>
+<p class="text-[10px] font-medium text-slate-400 uppercase tracking-wider">IPK Sarjana Manajemen</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</header>
+
+<!-- KEY STATS SECTION -->
+<section class="bg-slate-900 border-y border-slate-800 py-10">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div class="p-4">
+<p class="text-3xl sm:text-4xl font-extrabold text-brand-400">100%</p>
+<p class="text-sm font-medium text-slate-400 mt-1">Sourcing End-to-End</p>
+</div>
+<div class="p-4">
+<p class="text-3xl sm:text-4xl font-extrabold text-brand-400">Rp 1M+</p>
+<p class="text-sm font-medium text-slate-400 mt-1">Rekor Penjualan Retail</p>
+</div>
+<div class="p-4">
+<p class="text-3xl sm:text-4xl font-extrabold text-brand-400">300+</p>
+<p class="text-sm font-medium text-slate-400 mt-1">Siswa & Calon Lulusan Dibimbing</p>
+</div>
+<div class="p-4">
+<p class="text-3xl sm:text-4xl font-extrabold text-brand-400">2x</p>
+<p class="text-sm font-medium text-slate-400 mt-1">Penghargaan Inovasi Kota/Kab</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="tentang" class="py-20 bg-slate-950">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 relative">
+<div class="p-8 bg-slate-900 rounded-2xl border border-slate-800 shadow-xl space-y-6">
+<h3 class="text-lg font-bold text-white flex items-center">
+<span class="w-1.5 h-6 bg-brand-500 rounded-full mr-3"></span>
+Spesialisasi Utama
+</h3>
+<ul class="space-y-4">
+<li class="flex items-start space-x-3 text-slate-300">
+<svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+</svg>
+<span><strong>Talent Acquisition:</strong> End-to-end recruitment, sourcing, screening, dan komunikasi kandidat.</span>
+</li>
+<li class="flex items-start space-x-3 text-slate-300">
+<svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+</svg>
+<span><strong>Marketing & Partnership:</strong> Kolaborasi antar perusahaan, edukasi bisnis, dan relasi profesional.</span>
+</li>
+<li class="flex items-start space-x-3 text-slate-300">
+<svg class="w-5 h-5 text-brand-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+</svg>
+<span><strong>Customer Service & Sales:</strong> Keahlian persuasi tinggi dengan target penjualan miliaran rupiah.</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="lg:col-span-7 space-y-6">
+<h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+Menghubungkan <span class="text-brand-400">Bakat Terbaik</span> dengan Pertumbuhan Organisasi
+</h2>
+<p class="text-slate-400 leading-relaxed">
+Latar belakang saya sebagai lulusan Manajemen dari <strong>Universitas Ibn Khaldun Bogor (IPK 3.70)</strong> memberikan landasan kuat dalam pengelolaan sumber daya manusia dan strategi bisnis. Pengalaman kerja lintas sektor saya—mulai dari memimpin rekrutmen di PT. Bintang Pelajar, membimbing talenta muda di sekolah kejuruan, hingga melampaui target penjualan di brand global (Charles & Keith)—membentuk saya menjadi profesional yang adaptif dan solutif.
+</p>
+<p class="text-slate-400 leading-relaxed">
+Saya percaya bahwa setiap organisasi membutuhkan tim yang tangguh dan selaras dengan visi perusahaan. Di situlah keahlian saya berfokus: melakukan kurasi, pendekatan humanis, dan pengelolaan data yang efisien guna menemukan talenta terbaik.
+</p>
+
+<div class="pt-4 grid grid-cols-2 gap-4">
+<div class="border-l-2 border-brand-500 pl-4">
+<h4 class="text-sm font-semibold text-white">Pendidikan Terakhir</h4>
+<p class="text-xs text-slate-400 mt-1">S1 Manajemen (UIKA Bogor, 2019-2025)</p>
+</div>
+<div class="border-l-2 border-brand-500 pl-4">
+<h4 class="text-sm font-semibold text-white">Kompetensi Inti</h4>
+<p class="text-xs text-slate-400 mt-1">HR Sourcing, Sales Strategy, Relationship</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CORE SKILLS / KEAHLIAN -->
+<section id="keahlian" class="py-20 bg-slate-900">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+<h2 class="text-3xl font-extrabold text-white sm:text-4xl">Keahlian & Kompetensi Utama</h2>
+<p class="text-slate-400">Kombinasi keterampilan dalam bidang Sumber Daya Manusia, Pemasaran, dan Manajemen Hubungan.</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Skill Card 1: Talent Acquisition -->
+<div class="bg-slate-950 p-8 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition duration-300">
+<div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6">
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+</svg>
+</div>
+<h3 class="text-xl font-bold text-white mb-3">Talent Acquisition & HR</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-6">Kemampuan mengelola alur rekrutmen dari awal hingga akhir, menyaring bakat, dan menggunakan metrik rekrutmen untuk hasil terbaik.</p>
+<div class="space-y-3">
+<div>
